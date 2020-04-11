@@ -1,1 +1,2 @@
-Welcome to the sju-coml.github.io wiki!
+## 어떻게 만들까
+- [ ] 웹잘하는사람?
